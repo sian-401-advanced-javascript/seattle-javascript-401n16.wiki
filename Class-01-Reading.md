@@ -1,3 +1,5 @@
+Class 01 Reading
+
 **Why would you want to run JavaScript code outside of a browser?**
 * Running JavaScript outside a browser means you are using node. js to execute your JavaScript code - this allows us to use JavaScript without using an HTML page to run functions. 
 **What is the difference between a module and a package?**
